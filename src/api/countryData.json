@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125800000,
+    "interestingFact": "Japan has more than 6,800 islands."
+  },
+  {
+    "id": 2,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26000000,
+    "interestingFact": "Australia is home to more kangaroos than people."
+  },
+  {
+    "id": 3,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 214000000,
+    "interestingFact": "Brazil produces over one-third of the world’s coffee."
+  },
+  {
+    "id": 4,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 40000000,
+    "interestingFact": "Canada has the longest coastline in the world."
+  },
+  {
+    "id": 5,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 109000000,
+    "interestingFact": "The Great Pyramid of Giza is the only surviving wonder of the ancient world."
+  },
+  {
+    "id": 6,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1420000000,
+    "interestingFact": "India is the world’s largest producer of milk."
+  },
+  {
+    "id": 7,
+    "countryName": "Iceland",
+    "capital": "Reykjavík",
+    "population": 380000,
+    "interestingFact": "Iceland has no mosquitoes."
+  },
+  {
+    "id": 8,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": 1410000000,
+    "interestingFact": "China is the only country with a giant panda population in the wild."
+  },
+  {
+    "id": 9,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": 59000000,
+    "interestingFact": "Italy has more UNESCO World Heritage Sites than any other country."
+  },
+  {
+    "id": 10,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": 30000000,
+    "interestingFact": "Nepal is home to 8 of the world’s 14 tallest mountains, including Mount Everest."
+  }
+]
